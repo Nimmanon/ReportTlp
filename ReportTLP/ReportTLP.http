@@ -1,0 +1,6 @@
+@ReportTLP_HostAddress = http://localhost:5244
+
+GET {{ReportTLP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

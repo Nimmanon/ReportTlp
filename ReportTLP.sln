@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReportTLP", "ReportTLP\ReportTLP.csproj", "{8A4C0C98-6E0D-453D-8BD8-4ECEEDC4A9EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Datacenter", "Datacenter\Datacenter.csproj", "{5357C16B-C0DC-4D68-9B3D-3537616C42A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A4C0C98-6E0D-453D-8BD8-4ECEEDC4A9EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A4C0C98-6E0D-453D-8BD8-4ECEEDC4A9EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A4C0C98-6E0D-453D-8BD8-4ECEEDC4A9EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A4C0C98-6E0D-453D-8BD8-4ECEEDC4A9EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5357C16B-C0DC-4D68-9B3D-3537616C42A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5357C16B-C0DC-4D68-9B3D-3537616C42A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5357C16B-C0DC-4D68-9B3D-3537616C42A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5357C16B-C0DC-4D68-9B3D-3537616C42A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C592C2DB-F217-43AD-9EF2-F7ED1712019D}
+	EndGlobalSection
+EndGlobal
